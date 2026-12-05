@@ -11,16 +11,16 @@ This is a minimal implementation of the RAG model for question answering
 ## Installation
 ### Install the required packages
 
-'''bash
+```bash
 $ pip insall -r requirements.txt
-'''
+```
 
 
 ### setup the environment variables
 
-'''bash
+```bash
 $ cp .env.example .env
-'''
+```
 
 
 set your environment variables in the '.env' file like 'OPENAI_API_KEY' value.
